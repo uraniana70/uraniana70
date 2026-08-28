@@ -18,29 +18,32 @@ My current work and research interests sit at the intersection of:
 ## Selected Work
 
 ### 🏛️ MEGDA — Model for European Governance of Democratic AI
+
 Independent policy-design project exploring how AI can support public decision-making while preserving **human accountability, contestability and democratic legitimacy**.
 
 The model examines the separation between technical evidence, legal responsibility and democratic authority, with mechanisms for independent verification, human review, challenge and reopening.
 
-**→ **→ [Explore MEGDA](https://uraniana70.github.io/megda-governance/about-megda.html)**
+[→ Explore MEGDA](https://uraniana70.github.io/megda-governance/about-megda.html)
 
 ---
 
 ### 📚 Documentation Architecture
+
 Case study on transforming fragmented legal, technical and operational information into a structured documentation and knowledge system.
 
 Focus areas include taxonomy design, traceability, information retrieval, governance and AI-readiness.
 
-**→ [View case study](https://github.com/uraniana70/documentation-architecture))**
+[→ View case study](https://uraniana70.github.io/documentation-architecture/)
 
 ---
 
 ### ⚙️ Contract Documentation Automation
+
 Case study exploring how structured data, validation rules and document automation can improve consistency and reliability in contract generation.
 
 The project combines workflow design, data validation, exception handling and automated document production.
 
-**→ [View case study](https://github.com/uraniana70/contract-automation)**
+[→ View case study](https://uraniana70.github.io/contract-automation/)
 
 ## What I am exploring
 
@@ -57,6 +60,6 @@ My broader interest is in designing systems where AI strengthens human agency wi
 🌍 Italy–US professional experience  
 🤖 Training in AI & Law, AI Ethics, Data Privacy and AI Security
 
-### Connect
+## Connect
 
 [LinkedIn](https://www.linkedin.com/in/mgdascanio/)
