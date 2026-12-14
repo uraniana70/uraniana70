@@ -17,6 +17,22 @@ My current work and research interests sit at the intersection of:
 
 ## Selected Work
 
+### 📊 FORECASH — AI-Assisted Financial Operations & Cash Flow Intelligence
+
+Independent portfolio project demonstrating how business analysis, financial operations, information governance and AI-assisted development can support executive decision-making.
+
+The project includes a working 90-day cash flow forecasting model, an executive dashboard, structured financial datasets, documented business requirements and functional system architecture.
+
+**Validated results:** 7/7 functional test scenarios verified, 6/6 validation controls passed and 10/10 dashboard indicators verified.
+
+All financial data are synthetic.
+
+**Focus areas:** Business Operations, Financial Operations, Business Analysis, Process Improvement, Risk Monitoring, Quality Assurance and AI-Assisted Workflows.
+
+[→ Explore FORECASH](https://github.com/uraniana70/forecash)
+
+---
+
 ### 🏛️ MEGDA — Model for European Governance of Democratic AI
 
 Independent policy-design project exploring how AI can support public decision-making while preserving **human accountability, contestability and democratic legitimacy**.
