@@ -1,6 +1,6 @@
 # Maria Grazia D'Ascanio
 
-**AI Governance · Process Design · Knowledge Systems · Responsible AI Workflows**
+Business Operations · Process Improvement · Information Governance · AI-Assisted Solutions · AI Governance
 
 Law-trained professional working across operations, process improvement, information governance and AI-assisted workflows.
 
